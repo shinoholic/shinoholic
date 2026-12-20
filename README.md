@@ -22,10 +22,10 @@ Student developer & founder of [AeroX](https://aeroxdevs.in), a developer commun
 **[Hedwig](https://hedwig.site)** &nbsp;·&nbsp; <samp>Discord.js, TypeScript</samp><br>
 A multipurpose Discord bot anyone can invite and use in their server.
 
-**[piccdn](https://github.com/itsfizys/piccdn)** &nbsp;·&nbsp; <samp>TypeScript, GitHub API</samp><br>
+**[piccdn](https://github.com/shinoholic/piccdn)** &nbsp;·&nbsp; <samp>TypeScript, GitHub API</samp><br>
 A simple API for fetching images from multiple categories to use in your projects.
 
-**[Quotes CDN](https://github.com/itsfizys/quotescdn)** &nbsp;·&nbsp; <samp>JavaScript, Node.js</samp><br>
+**[Quotes CDN](https://github.com/shinoholic/quotescdn)** &nbsp;·&nbsp; <samp>JavaScript, Node.js</samp><br>
 A no-key API for 25,000 quotes and author details, with search and customizable SVG quote cards.
 
 <img src="./hd-stats.svg" width="620" alt="stats"/>
