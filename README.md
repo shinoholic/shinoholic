@@ -11,7 +11,7 @@
 
 <img src="./hd-about.svg" width="620" alt="about"/>
 
-Student developer and founder of [AeroX](https://aeroxdevs.in), a developer community of over 7,000 members. I build Discord bots, developer tools, and projects focused on creating useful solutions for developers.
+Student developer & founder of [AeroX](https://aeroxdevs.in), a developer community of 7,000+ members. Building Discord bots and tools.
 
 <img src="./hd-stack.svg" width="620" alt="stack"/>
 
