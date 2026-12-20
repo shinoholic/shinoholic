@@ -4,7 +4,7 @@
 
 <img src="./stats.svg" width="620" alt="Contributions in the last year"/>
 
-[itsfizys.gg](https://itsfizys.gg) &nbsp;·&nbsp;
+[shino.bond](https://shino.bond) &nbsp;·&nbsp;
 [discord](https://discord.gg/aerox) &nbsp;·&nbsp;
 [youtube](https://youtube.com/@aeroxdevs)
 
